@@ -1,2 +1,3 @@
 # hsluoyz.github.io
-The personal website for Yang Luo
+
+hsluoyz.com now redirects to https://yangluo.org/
